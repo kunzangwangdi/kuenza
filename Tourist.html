@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+</style>
+    <link rel="stylesheet" href="./css/Tourist.css">
+    <title>RentIt-Service-Tourist</title>
+    <link rel="shortcut icon" href="./Image/header.png" type="image/x-icon">
+</head>
+<body>
+    <header id="header">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="./Image/Logo.png" alt="Logo" />
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="service.html">Service</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+    
+    <div class="service-hero">
+        <div class="service-text">
+        <h2 id="sText">TOURIST HOMESTAY</h2>
+<p>Experience authentic Bhutanese living with comfort, culture, and a warm homely atmosphere.</p>
+</div>
+    </div>
+
+    <div class="container">
+        <div id="myForm" class="form-box">
+            <form>
+                <h3>Contact Form</h3>
+                <label>Name</label>
+                <input type="text" placeholder="Your Name" required id="name">
+                <label>Email</label>
+                <input type="email" placeholder="Your Email" required id="email">
+
+                <label>Contact Number</label>
+                <input type="Number" placeholder="Your Number" required id="number">
+
+                <label>Date of stay</label>
+                <input type="date" placeholder="Date of booking" required id="stay">
+
+                <button type="button" onclick="submitForm()">Submit</button>
+                <button type="button" onclick="closeForm()">Close</button>
+            </form>
+        </div> 
+        <div id="overlay"></div>
+
+
+    <div class="student">
+        <div class="student-image">
+            <img src="./Image/T1.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Thimphu</h3>
+            <p>Explore authentic Bhutanese homestays at Damchoe's Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+    <!-- 2 -->
+     <div class="student">
+        <div class="student-image">
+            <img src="./Image/T2.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Paro</h3>
+            <p>Explore authentic Bhutanese homestays at Kinley Wangchuk Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+    <!-- 3 -->
+     <div class="student">
+        <div class="student-image">
+            <img src="./Image/T3.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Paro</h3>
+            <p>Explore authentic Bhutanese homestays at Ugyen Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 4 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/T4.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Punakha</h3>
+            <p>Explore authentic Bhutanese homestays at LaLa Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 5 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/T5.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Punakha</h3>
+            <p>Explore authentic Bhutanese homestays at Ama Oms Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 6 -->
+     <div class="student">
+        <div class="student-image">
+            <img src="./Image/T6.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Punakha</h3>
+            <p>Explore authentic Bhutanese homestays at Lotay Gyeltshen Village Home Stay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 7 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/T7.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Eco-Friendly</h3>
+            <p>Explore authentic Bhutanese homestays at Happiness Field Homstay Camping with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 8 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/T8.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Eco-friendly</h3>
+            <p>Explore authentic Bhutanese homestays at Ugyen Village Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 9 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/T9.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Bumthang</h3>
+            <p>Explore authentic Bhutanese homestays at Tshomo Homestay with comfortable stays, local hospitality, traditional food, and beautiful mountain views across Bhutan.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+
+</div>
+<div class="click-less">
+<button class="service-btn"><a href="service.html">Back to Service Page</a></button>
+</div>
+
+    <button id="robort" onclick="Press()">
+        <img src="./Image/Chatbot2-removebg-preview.png" />
+    </button>
+    
+    <div id="chat-box">
+      <div id="chat-header">Property Rental Bot</div>
+      <div id="chat-space"></div>
+      <div id="chat-input">
+        <input type="text" id="user-input" placeholder="Type a message...">
+        <button id="send-btn">Send</button>
+      </div>
+    </div>
+
+    <footer>
+    <div class="footer-container">
+        <div class="footer-image">
+            <img src="./Image/Logo.png" alt="">
+
+        </div>
+        <div class="footer-content">
+            <h3>Contact Us</h3>
+            <p>Email:rentyul928@gmail.com</p>
+            <p>Phone:+97517989930</p>
+            <p>Address:Gelephu</p>
+        </div>
+        <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul class="list-footer">
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About</a></li>
+             <li><a href="service.html">Services</a></li>
+             <li><a href="blog.html">Blog</a></li>
+             <li><a href="contact.html">Contact</a></li>
+        </ul>
+            </div>
+        <div class="footer-content">
+            <h3>Follow Us</h3>
+            <ul class="social-icons">
+            <li><a href="https://www.facebook.com/share/1Bc8CDgkwR/"><i class="fa-brands fa-facebook"></i></a></li>
+             <li><a href="https://www.instagram.com/jikme_jatsen?igsh=MThvYWN4cnoyYzZqOQ%3D%3D&utm_source=qr"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://www.tiktok.com/@jikmejatsan?_r=1&_t=ZS-96T6prWGF52"><i class="fa-brands fa-tiktok"></i></a></li>
+                </ul>
+            
+        </div>
+    </div>
+    <div class="bottom-bar">
+        <p>&copy;2026 Rentit.All rights reserved</p>
+    </div>
+    </footer>
+  
+    <script src="./js/chatbot.js"></script>
+    <script src="./js/script.js"></script>
+    <script src="./js/student.js"></script>
+</body>
+</html>

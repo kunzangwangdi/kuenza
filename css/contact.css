@@ -1,0 +1,601 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+    font-size: 20px;
+}
+
+body{
+    background-color: #F2F3EE;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+/* GLOBAL FIX */
+html,
+body {
+  overflow-x: hidden; /* 🔥 prevents right-side overflow */
+  margin: 0;
+}
+/* ===== HEADER ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.header-scrolled {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #3E6143;
+  height: 85px;
+}
+.logo img{
+    width: 100px;
+    height: 40px;
+    margin-bottom: 15px;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin-top: 8px;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+.nav-links a:hover{
+  color: #E5C16E;
+}
+
+/* Actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+/* Animation */
+.hamburger.is-open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.is-open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.is-open span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+/* Prevent scroll when menu open */
+body.menu-open {
+  overflow: hidden;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+  background-color:#3E6143;
+    padding-top: 50px;
+    color: white;
+}
+.footer-container{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+.footer-image img{
+    width: 250px;
+    height: 100px;
+    margin-left: 40px;
+}
+.footer-content{
+    width:33.3%;
+    color: #ffffff;
+}
+h3 {
+  font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.footer-content p{
+    width: 190px;
+    margin: auto;
+    padding: 7px;
+}
+.footer-content ul{
+    text-align: center;
+}
+.list-footer li {
+   width: auto;
+    text-align: center;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+ }
+.list-footer a {
+   text-decoration: none;
+    color: #ffffff;
+ }
+.list-footer li::before{
+    content: "";
+    position: absolute;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 2px;
+    background-color: #f5c16e;
+    transition-duration: .5s;
+}
+.list-footer li:hover::before{
+    width: 70px;
+}
+.social-icons{
+    text-align: center;
+    padding: 0;
+}
+.social-icons li{
+    display: inline-block;
+    text-align: center;
+    padding: 5px
+}
+.social-icons i {
+   color: #ffffff;
+    font-size: 25px;
+ }
+a {
+  text-decoration: none;
+}
+a:hover{
+    color:#f5c16e;
+}
+.social-icons i:hover{
+    color: #f5c16e;
+}
+.bottom-bar{
+    background-color:#222222;
+    text-align: center;
+    margin-top: 50px;
+}
+.bottom-bar p{
+    color: #ffffff;
+    margin: 0;
+    font-size: 16px;
+    padding: 3px;
+}
+
+
+
+body::-webkit-scrollbar{
+  display: none;
+ }
+
+
+
+/* ---------------- MOBILE VIEW ---------------- */
+
+@media (max-width: 640px){
+
+    .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 70%;
+    background:#3E6143;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+
+    z-index: -1;
+  }
+
+  .nav-links.active {
+    transform: translateX(0);
+  }
+
+  .nav-links li {
+    margin: 20px 0;
+  }
+
+    .footer-container{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-content{
+        width: 100%;
+    }
+
+    .footer-image img{
+        width: 240px;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+
+    h3{
+        font-size: 20px;
+    }
+
+    .bottom-bar p{
+        font-size: 13px;
+    }
+}
+
+ body::-webkit-scrollbar{
+  display: none;
+ }
+
+/* ================= CONTACT HERO ================= */
+.contact-hero{
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,2,0.6), rgba(0,0,0,0.8)),
+    url("../Image/contact-bg.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-text{
+    color: white;
+}
+
+#cText{
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* ================= CONTACT SECTION ================= */
+.contact-bg{
+    width: 100%;
+    height: 18vh;
+    background-color:#f2f3ee;
+    display: grid;
+    place-items:center;
+    text-align: center;
+}
+
+.contact-bg h2{
+    color: black;
+    text-underline-offset: 8px;
+}
+
+.contact-bg p{
+    color: black;
+}
+
+/* ================= BODY ================= */
+.contact-body{
+    width: 100%;
+    padding: 40px;
+    background-color: #f2f3ee;
+}
+
+/* GRID FIX */
+.contact-info{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+/* CARDS */
+.contact-info div{
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(to right,#fff,rgb(223,246,244));
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.contact-info div:hover{
+    transform: scale(1.03);
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* header */
+@media(max-width:640px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+     footer {
+    padding-top: 30px;
+  }
+   .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-content {
+    width: 100%; 
+  }
+  .list-footer{
+      display: none;
+    }
+  .footer-image img {
+    width: 250px;
+    height: auto;
+    margin: 0 auto;
+  }
+.footer-content p {
+    width: 90%;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  .list-footer li {
+    padding: 5px;
+  }
+
+  .social-icons li {
+    padding: 5px 10px;
+  }
+
+  .social-icons i {
+    font-size: 22px;
+  }
+
+  .bottom-bar p {
+    font-size: 14px;
+  }
+     
+}
+/* ================= MEDIA QUERY FOR 640px ================= */
+@media (max-width: 640px) {
+  .contact-hero {
+    height: auto;
+    padding: 40px 15px;
+    text-align: center;
+  }
+
+  #cText {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .contact-bg {
+    height: auto;
+    padding: 20px;
+  }
+
+  .contact-body {
+    padding: 20px;
+  }
+
+  .contact-info {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    flex-direction: column;   /* stack items vertically */
+    padding: 15px;
+    gap: 15px;
+  }
+
+  /* FORM */
+  form {
+    width: 100%;
+    padding: 5px;
+  }
+
+  /* INPUT FIELDS */
+  .form-input {
+    width: 100%;
+    font-size: 14px;
+  }
+  textarea{
+    width: 100%;
+  }
+
+  /* GRID INSIDE FORM -> STACK IN ONE COLUMN */
+  form div {
+    grid-template-columns: 1fr;
+  }
+
+  /* BUTTON */
+  button {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 15px;
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  /* MAP */
+  .map {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .map iframe {
+    height: 300px;   /* reduce height for mobile */
+  }
+
+  /* OPTIONAL: heading */
+  .touch {
+    text-align: center;
+    font-size: 18px;
+  }
+}
+#robort {
+    height: 60px;
+    width: 60px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: black;
+    cursor: pointer;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    animation: bounce 2s infinite;
+}
+#robort img {
+    width: 100%;
+    height: 100%;
+   
+}
+#chat-box {
+    position: fixed;
+    bottom: 90px;
+    right: 90px;
+    width: 300px;
+    max-height: 350px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    overflow: hidden; /* important: keeps button inside */
+}
+
+@keyframes bounce {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-10px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+#chat-header {
+    background: #0078d7;
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+    font-weight: bold;
+}
+
+#chat-space {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.message {
+    padding: 10px 14px;
+    border-radius: 18px;
+    max-width: 75%;
+    font-size: 14px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+/* User messages (right side, blue bubble) */
+.user {
+    background-color: #0078d7;
+    color: #fff;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+/* Bot messages (left side, gray bubble) */
+.bot {
+    background-color: #e5e5ea;
+    color: #000;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+#chat-input {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-top: 1px solid #ccc;
+    background: #fff;
+}
+
+#chat-input input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 20px;
+    background: #f1f1f1;
+    outline: none;
+    margin-right: 8px;
+}
+
+#chat-input button {
+    border: none;
+    background: #0078d7;
+    color: #fff;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Hover and active states */
+#chat-input button:hover {
+    background: #005bb5;
+}
+#chat-input button:active {
+    background: #004a94;
+}

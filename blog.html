@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+</style>
+    <link rel="stylesheet" href="./css/blog.css">
+    <title>RentIt-Blog</title>
+    <link rel="shortcut icon" href="./Image/header.png" type="image/x-icon">
+</head>
+<body>
+     <header id="header">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="./Image/Logo.png" alt="Logo" />
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="service.html">Service</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div class="banner">
+        <div class="container">
+
+            <h1 class="banner-title">
+                <span>Rent.</span> Blog
+            </h1>
+
+            <p>Everything that you want to know about rent</p>
+
+            <form action="https://www.google.com/search" method="Get">
+                <input type="text" class="input" placeholder="Find your comfort...">
+
+                <button type="submit" class="btn">
+                    
+                   <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Rent -->
+
+    <section class="rent" id="rent">
+
+        <div class="container">
+
+            <div class="title">
+                <h1>Rent</h1>
+                <p>Recent rooms in the blog</p>
+            </div>
+
+            <div class="rent-content">
+
+                <div class="rent-items">
+
+                    <div class="rent-img">
+                        <img src="./Image/r4.jpg" alt="">
+
+                        <span>
+                            <i class="fa-regular fa-heart" id="heart" onclick="add()"></i> 
+                            <h4 id="count">0</h4>
+                        </span>
+
+                        
+                    </div>
+
+                    <div class="rent-title">
+                        <a href="#">
+                            Make an awesome rent portfolio for college or university
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="rent-items">
+
+                    <div class="rent-img">
+                        <img src="./Image/r5.jpg" alt="">
+
+                        <span>
+                            <i class="fa-regular fa-heart" id="heart" onclick="add()"></i>
+                             <h4 id="count">0</h4>
+                        </span>
+
+                       
+                    </div>
+
+                    <div class="rent-title">
+                        <a href="#">
+                            Find your perfect room for students
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="rent-items">
+
+                    <div class="rent-img">
+                        <img src="./Image/r11.jpg" alt="">
+                        <span>
+                            <i class="fa-regular fa-heart" id="heart" onclick="add()"></i> 
+                             <h4 id="count">0</h4>
+                        </span>
+
+                        
+                    </div>
+
+                    <div class="rent-title">
+                        <a href="#">
+                            Comfortable rental property ideas
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Blog -->
+
+    <section class="blog" id="blog">
+
+        <div class="container">
+
+            <div class="title">
+                <h2>Latest Blog</h2>
+                <p>Recent blog about rent</p>
+            </div>
+
+            <div class="blog-content">
+
+            <div class="blog-items">
+
+    <div class="blog-img">
+        <img src="./Image/r1.jpg" alt="">
+        <span>
+            <i class="fa-regular fa-heart"></i>
+        </span>
+    </div>
+
+    <div class="blog-text">
+
+        <span>20 June 2023</span>
+
+        <h2>Affordable Rooms for Everyone</h2>
+
+        <p>
+           Find your perfect home with comfort, convenience, and
+            affordability all in one place. Explore spaces designed 
+            to match your lifestyle and make every day feel welcoming....
+
+            <span class="more-text">
+              Browse verified listings, compare options, and connect directly 
+              with property owners. Start your journey to a better living experience 
+              today with a home that fits your needs and budget.  
+            </span>
+        </p>
+
+        <a href="#" class="read-more-btn">Read More</a>
+
+    </div>
+
+</div>
+
+ <div class="blog-items">
+    <div class="blog-img">
+        <img src="./Image/r8.jpg" alt="">
+        <span>
+            <i class="fa-regular fa-heart"></i>
+        </span>
+    </div>
+
+    <div class="blog-text">
+
+        <span>20 June 2023</span>
+
+        <h2>Affordable Rooms for Everyone</h2>
+
+        <p>
+            Find comfortable and affordable rooms designed for every lifestyle.
+            Whether you're a student, professional, or family, we make finding
+            your perfect space simple and stress-free...
+
+            <span class="more-text">
+                Our platform offers verified listings, flexible rental options,
+                secure communication with landlords, and detailed room information.
+                We help you save time and find a place that truly feels like home.
+            </span>
+        </p>
+
+        <a href="#" class="read-more-btn">Read More</a>
+
+    </div>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <div class="about-content">
+
+                <div>
+                    <img src="./Image/r2.jpg" alt="">
+                </div>
+
+                <div class="about-text">
+
+                    <div class="title">
+                        <h2>Renting</h2>
+                        <p>Renting home is my hobby</p>
+                    </div>
+
+                    <p>
+                        It is a long established fact that a reader will be
+                        distracted by the readable content of a page when
+                        looking at its layout.
+                    </p>
+                    <p>If you want to rent it, rent now</p>
+                    <a href="service.html " class="a">Book Now</a>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    
+    <button id="robort" onclick="Press()">
+        <img src="./Image/Chatbot2-removebg-preview.png" />
+    </button>
+    
+    <div id="chat-box">
+      <div id="chat-header">Property Rental Bot</div>
+      <div id="chat-space"></div>
+      <div id="chat-input">
+        <input type="text" id="user-input" placeholder="Type a message...">
+        <button id="send-btn">Send</button>
+      </div>
+    </div>
+    
+    <footer>
+    <div class="footer-container">
+        <div class="footer-image">
+            <img src="./Image/Logo.png" alt="">
+            </div>
+        <div class="footer-content">
+            <h3>Contact Us</h3>
+            <p>Email:rentyul928@gmail.com</p>
+            <p>Phone:+97517989930</p>
+            <p>Address:Gelephu</p>
+        </div>
+        <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul class="list-footer">
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About</a></li>
+             <li><a href="service.html">Services</a></li>
+             <li><a href="blog.html">Blog</a></li>
+             <li><a href="contact.html">Contact</a></li>
+        </ul>
+            </div>
+
+        <div class="footer-content">
+            <h3>Follow Us</h3>
+            <ul class="social-icons">
+            <li><a href="https://www.facebook.com/share/1Bc8CDgkwR/"><i class="fa-brands fa-facebook"></i></a></li>
+             <li><a href="https://www.instagram.com/jikme_jatsen?igsh=MThvYWN4cnoyYzZqOQ%3D%3D&utm_source=qr"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://www.tiktok.com/@jikmejatsan?_r=1&_t=ZS-96T6prWGF52"><i class="fa-brands fa-tiktok"></i></a></li>
+                </ul>
+            
+        </div>
+    </div>
+    <div class="bottom-bar">
+        <p>&copy;2026 Rentit.All rights reserved</p>
+    </div>
+    </footer>
+
+<script src="./js/chatbot.js"></script>
+<script src="./js/script.js"></script>
+<script src="./js/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+</style>
+    <link rel="stylesheet" href="./css/local.css">
+    <title>RentIt-Service-Local</title>
+    <link rel="shortcut icon" href="./Image/header.png" type="image/x-icon">
+</head>
+<body>
+    <header id="header">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="./Image/Logo.png" alt="Logo" />
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="service.html">Service</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+    
+    <div class="service-hero">
+        <div class="service-text">
+        <h2 id="sText">Local Service Directory</h2>
+<p>Start a new chapter of your life with us at RentIT, where comfort, convenience, and affordable living come together to help you find the perfect place to call home.</p>
+</div>
+    </div>
+    <div class="container">
+        <div id="myForm" class="form-box">
+            <form>
+                <h3>Contact Form</h3>
+                <label>Name</label>
+                <input type="text" placeholder="Your Name" required id="name">
+                <label>Email</label>
+                <input type="email" placeholder="Your Email" required id="email">
+
+                <label>Contact Number</label>
+                <input type="Number" placeholder="Your Number" required id="number">
+
+                <label>Date of stay</label>
+                <input type="date" placeholder="Date of booking" required id="stay">
+
+                <button type="button" onclick="submitForm()">Submit</button>
+                <button type="button" onclick="closeForm()">Close</button>
+            </form>
+        </div> 
+        <div id="overlay"></div>
+
+    <div class="student">
+        <div class="student-image">
+            <img src="./Image/L1.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Trashigang Eastside Rentals</h3>
+            <p>Student-friendly rooms and shared apartments near town.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+    <!-- 2 -->
+     <div class="student">
+        <div class="student-image">
+            <img src="./Image/L2.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Punakha Golden Fields Homes</h3>
+            <p>Beautiful houses near rice fields and scenic views.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+    <!-- 3 -->
+     <div class="student">
+        <div class="student-image">
+            <img src="./Image/L3.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Bumthang Peaceful Stays</h3>
+            <p>Quiet and spiritual environment rentals for long-term stays</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 4 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/L4.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Thimphu Comfort Rentals</h3>
+            <p>Affordable city apartments and student rooms near the capital.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 5 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/L5.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Gedu Hillside Homes</h3>
+            <p>Peaceful rental houses close to colleges with mountain views.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 6 -->
+     <div class="student">
+        <div class="student-image">
+            <img src="./Image/L6.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Phuntsholing Gateway Stays</h3>
+            <p>Budget-friendly rooms near the border town for workers and travelers.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 7 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/L7.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Paro Valley Nest Rentals</h3>
+            <p>Cozy homes and homestays in a calm tourist-friendly area.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 8 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/L8.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Samtse Green Valley Rentals</h3>
+            <p>Simple and affordable housing surrounded by nature.</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+    <!-- 9 -->
+      <div class="student">
+        <div class="student-image">
+            <img src="./Image/L9.jpg" alt="">
+            </div>
+            <div class="student-content">
+                <h3>Wangdue Riverside Homes</h3>
+            <p>Family-friendly houses near river views and local markets</p>
+            <button class="book-now" onclick="showForm()">Book Now</button>
+        </div>
+    </div>
+
+
+</div>
+<div class="click-less">
+<button class="service-btn"><a href="service.html">Back to Service Page</a></button>
+</div>
+
+    <button id="robort" onclick="Press()">
+        <img src="./Image/Chatbot2-removebg-preview.png" />
+    </button>
+    
+    <div id="chat-box">
+      <div id="chat-header">Property Rental Bot</div>
+      <div id="chat-space"></div>
+      <div id="chat-input">
+        <input type="text" id="user-input" placeholder="Type a message...">
+        <button id="send-btn">Send</button>
+      </div>
+    </div>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-image">
+            <img src="./Image/Logo.png" alt="">
+
+        </div>
+        <div class="footer-content">
+            <h3>Contact Us</h3>
+            <p>Email:rentyul928@gmail.com</p>
+            <p>Phone:+97517989930</p>
+            <p>Address:Gelephu</p>
+        </div>
+        <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul class="list-footer">
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About</a></li>
+             <li><a href="service.html">Services</a></li>
+             <li><a href="blog.html">Blog</a></li>
+             <li><a href="contact.html">Contact</a></li>
+        </ul>
+            </div>
+        <div class="footer-content">
+            <h3>Follow Us</h3>
+            <ul class="social-icons">
+            <li><a href="https://www.facebook.com/share/1Bc8CDgkwR/"><i class="fa-brands fa-facebook"></i></a></li>
+             <li><a href="https://www.instagram.com/jikme_jatsen?igsh=MThvYWN4cnoyYzZqOQ%3D%3D&utm_source=qr"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://www.tiktok.com/@jikmejatsan?_r=1&_t=ZS-96T6prWGF52"><i class="fa-brands fa-tiktok"></i></a></li>
+                </ul>
+            
+        </div>
+    </div>
+    <div class="bottom-bar">
+        <p>&copy;2026 Rentit.All rights reserved</p>
+    </div>
+    </footer>
+    
+    <script src="./js/chatbot.js"></script>
+    <script src="./js/script.js"></script>
+    <script src="./js/student.js"></script>
+</body>
+</html>
